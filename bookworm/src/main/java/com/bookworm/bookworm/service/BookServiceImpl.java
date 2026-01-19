@@ -72,7 +72,7 @@ public class BookServiceImpl implements BookService {
         }
     }
 
-    // ✅ Pagination & Sorting
+    // Pagination & Sorting
     @Override
     public Page<Book> getBooksWithPaginationAndSorting(
             int page,
